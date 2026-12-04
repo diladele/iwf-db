@@ -1,11 +1,11 @@
 {
     "module": "iwf",
     "format": "dat",
-    "created": "2026-12-03T06:53:18.372838",
+    "created": "2026-12-04T05:44:11.235878",
     "files": [
         {
             "name": "iwflist.dat",
-            "checksum": "9C71DCE5519CA6F094D1AF7E28B1036A"
+            "checksum": "CC61E4A438552C13A3609964C6B3EE82"
         }
     ]
 }
